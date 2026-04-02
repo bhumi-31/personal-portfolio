@@ -208,8 +208,24 @@ const AchievementsSection = () => {
                     </div>
                   </div>
                 </div>
-
-
+                <div className="relative z-10 p-6 md:p-8 bg-black/40 rounded-3xl border border-white/5 overflow-hidden group">
+                  <div className="flex items-center justify-between mb-6">
+                    <h4 className="text-[10px] md:text-xs font-mono font-bold tracking-[0.3em] uppercase text-slate-500">
+                      Activity Heatmap
+                    </h4>
+                    <span className="text-[10px] font-mono text-[#22d3ee]/60">1,429 Submissions / Year</span>
+                  </div>
+                  
+                  <div className="w-full overflow-x-auto pb-2 scrollbar-hide">
+                    <img 
+                      src="/leetcode-heatmap.png" 
+                      alt="LeetCode Activity Heatmap"
+                      className="min-w-[700px] h-auto opacity-80 group-hover:opacity-100 transition-opacity rounded-xl"
+                    />
+                  </div>
+                  
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628]/40 to-transparent pointer-events-none" />
+                </div>
               </SpotlightCard>
             )}
 

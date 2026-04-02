@@ -3,7 +3,6 @@ const Footer = () => {
     <footer
       className="py-8 px-4 text-center"
       style={{
-        borderTop: "1px solid rgba(100, 130, 180, 0.08)",
         backgroundColor: "#0a1628",
       }}
     >
